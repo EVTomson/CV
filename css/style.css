@@ -68,7 +68,7 @@ header h1 {
     height: 325px;
     object-fit: cover;
     object-position: 100% 100%;
-
+    transition: opacity 0.2s ease-in-out;
 }
 
 header h2 {
